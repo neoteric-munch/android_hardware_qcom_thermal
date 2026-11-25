@@ -675,7 +675,7 @@ namespace thermal {
 		},
 		{
 			TemperatureType::SKIN,
-			{ "skin-msm-therm-usr" },
+			{ "quiet_therm" },
 			"skin",
 			{
 			[LIGHT] = 36500,
